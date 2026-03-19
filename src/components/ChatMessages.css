@@ -1,0 +1,6 @@
+.chat-messages-container {
+    margin: 0 30px;
+    flex-grow: 1;
+    overflow-y: scroll;
+    scrollbar-width: none;
+}

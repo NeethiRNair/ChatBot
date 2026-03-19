@@ -1,0 +1,23 @@
+.chat-input-container {
+  display: flex;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.chat-send-button {
+  padding : 12px 15px;
+  margin-left: 10px;
+  border-radius: 10px;
+  border: none;
+  background-color: rgb(25, 135, 84);
+  color: #fff;
+  cursor: pointer;
+}
+ 
+.chat-input {
+  padding: 12px 10px;
+  border-width: 1px;
+  border-radius: 10px;
+  flex-grow: 1;
+}
+
